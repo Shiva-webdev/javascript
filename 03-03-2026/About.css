@@ -1,0 +1,48 @@
+.container{
+    display: inline;
+    margin-left: 50px;
+}
+.subnav{
+    position: absolute;
+   left: 700px;
+   top: 10px;
+}
+li>a{
+    text-decoration: none;
+    font-size: 20px;
+}
+.link{
+    
+    background-color: antiquewhite;
+}
+.nav{
+    
+}
+h5{
+    margin-left: 80px;
+}
+.para{
+    
+    position: absolute;
+    left: 250px;
+    top: 150px;
+    padding: 5px;
+}
+.moto{
+    
+    position: absolute;
+    left: 250px;
+    top: 300px;
+    width:800px;
+}
+.vision{
+    margin-top: 170px;
+    width: 700px;
+    margin-left: 100px;
+    
+}
+.our{
+    position: absolute;
+    left: 900px;
+    top: 500px;
+}

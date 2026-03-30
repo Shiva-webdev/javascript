@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<!-- <body> -->
+<!-- <h1>  Hello world </h1>
+    <button onclick="myfun()"> click me</button>
+
+    <script>
+        function myfun(){
+            alert("hello clicked")
+        }
+    </script> -->
+
+
+<!-- Event handling  -->
+<!-- the process of responding to the user performed action on document with a function in js is called Eh
+  The event handling can controlled in two ways 
+  1.writing event in html 
+  2.adding event listeners
+ -->
+<!-- <h1> hello world</h1>
+    <button id="mybtn"> click me</button> -->
+<!-- <script>
+        document.getElementById("mybtn").addEventListener('click',()=>{              //using arrow function
+            alert("hello clicked")
+        })
+    </script> -->
+<!-- <script>
+        let button = document.getElementById("mybtn")        //without using arrow function
+        button.addEventListener("click",function(){
+            alert(" button clicked")
+        })
+    </script> -->
+
+<!-- <body onload="displaymsg()">
+
+        <h1>hello</h1>
+        <p>Lorem ipsum dolor, sitate quod? Veniam magnam, magni nisi velit at a. Molestiae ratione quos ad nobis?</p>
+        <button id="myid">click me</button>
+        <script>
+         function displaymsg(){
+            alert("welcome to our site")
+            document.getElementById("myid").addEventListener('click',()=>{
+                alert("button clicked")
+            })
+         }
+        </script>
+    </body> -->
+
+<!--onoffline ononline  -->
+
+<!-- <body onoffline="display()" ononline="display1()" id="myid1" id="myid" >
+
+        <h1>hello</h1>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut, quis!</p>
+         <button>click me</button>
+
+         <script>
+      function display(){
+        alert("lost network")
+        document.getElementById("myid").innerHTML="lost network"
+        document.getElementById("myid").style.color="red";
+      }
+      function display1(){
+        alert("back to online")
+        document.getElementById("myid1")
+      }
+         </script>
+    </body> -->
+
+<!-- onresize -->
+
+        <body onresize="display()">
+            <h1>hello</h1>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut, quis!</p>
+         <button>click me</button>
+
+         <script>
+      function display(){
+        alert("window resized")
+        
+      }
+      </script>
+        </body>
+</html>

@@ -1,0 +1,51 @@
+.container{
+    display: inline;
+    margin-left: 50px;
+}
+.subnav{
+    position: absolute;
+    top:10px;
+    left:700px;
+    
+}
+li>a{
+    text-decoration: none;
+    font-size: 20px;
+}
+.link{
+    
+    background-color: antiquewhite;
+}
+.cource{
+    
+     height: 400px;
+     margin-top: 100px;
+}
+.java{
+    width: 300px;
+    margin: 20px;
+    height: 300px;
+}
+.mern{
+   
+    width: 300px;
+    height: 300px;
+    position: absolute;
+    left: 520px;
+    top: 225px;
+   
+}
+.python{
+    
+    width: 300px;
+    height: 300px;
+    position: absolute;
+    left: 1050px;
+    top: 230px;
+   
+}
+.list{
+    text-transform: uppercase;
+    font-size: 20px;
+    padding: 5px;
+}

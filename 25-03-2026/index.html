@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1 {
+            text-align: center;
+            color: rgb(255, 0, 68);
+        }
+
+        .container {
+            width: 300px;
+            margin: auto;
+        }
+        label {
+            display: block;
+
+        }
+        input {
+            width: 100%;
+            padding: 5px;
+        }
+        .row div {
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Fixed Deposite calculator</h1>
+    <div class="container">
+        <div class="row ">
+            <div>
+                <label> Name:</label>
+                <input type="text" placeholder="Enter your name " id="username">
+            </div>
+            <div>
+                <label> Amount:</label>
+                <input type="text" placeholder="Amount" id="amount">
+            </div>
+            <div>
+                <label> Tenure:</label>
+                <input type="text" placeholder="Enter your tenure time" id="tenure">
+            </div>
+            <div>
+                <label> Age:</label>
+                <input type="text" placeholder="Enter your age" id="age">
+            </div>
+            <p> status:Hey Name total maturity value is:</p>
+            <button type="submit" onclick="checkit()"> check </button>
+            <button> cancel</button>
+              <h3 id="result"></h3>
+        </div>
+    </div>
+    </div>
+
+
+    <script>
+     function checkit(){
+        var username=document.getElementById("username").value;
+        var amount=document.getElementById("amount").value;
+        var tenure=document.getElementById("tenure").value;
+        var age=document.getElementById("age").value;
+        alert("Button clicked")
+        var rate;
+        if(age>=60){
+            rate=7.5
+        }else{
+            rate=6.5;
+        }
+        var interest=(amount*rate*tenure)/100;
+        var total=amount+interest;
+
+        document.getElementById("result").innerHTML=
+        "hello " +username + " total amount = "+total;
+     }
+    </script>
+
+</body>
+
+</html>

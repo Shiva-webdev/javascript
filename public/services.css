@@ -1,0 +1,52 @@
+.list{
+    display: inline;
+    margin-left: 60px;  
+}
+.subnav{
+    position: absolute;
+    top: 30px;
+    left: 700px;
+}
+a{
+    text-decoration: none;
+   font-size: 20px;
+   
+}
+.sublist{
+  border-radius: 30px;
+color: aliceblue;
+  background-color: rgb(156, 23, 125);
+}
+.container{
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background-color: rgb(153, 45, 133);
+   
+    
+}
+body{
+    margin-top: 100px;
+}
+
+
+.services{
+    text-align:center;
+    padding:40px;
+}
+
+.service-box{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.service{
+    background:#f4f4f4;
+    padding:20px;
+    width:200px;
+    border-radius:10px;
+    font-weight:bold;
+}
